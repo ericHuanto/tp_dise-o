@@ -8,7 +8,7 @@ Todo corre en una VM Ubuntu de Azure con Docker Compose. Desde Internet solo se 
 - **Externos:** los GPS publican en el broker MQTT público; Donaciones envía las notificaciones por correo, SMS y WhatsApp.
 # Diagrama de Despliegue
 
-![](docs/cuartaEntrega/diagrama_de_despliegue_nube.png)
+![Diagrama de despliegue](diagramas/despliegue/diagrama_de_despliegue_bff_vFinal.png)
 
 ## 🤔 ¿Por qué una única VM?
 A pesar de las limitaciones que implica desplegar todo en una única VM, optamos por esta alternativa principalmente por dos razones. En primer lugar, dado el alcance del trabajo y la baja carga esperada, no se justificaba distribuir los servicios en varios nodos. En segundo lugar, simplifica considerablemente la operación: un único script de despliegue, un único crontab para los jobs y un solo lugar donde revisar los logs, además de un menor costo en Azure.
