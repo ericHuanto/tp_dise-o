@@ -15,6 +15,9 @@ El usuario y la clave del administrador salen de `ADMIN_USUARIO` y `ADMIN_PASSWO
 ---
 # Manual de pruebas
 
+>[!important]
+>Como la app ya no está desplegada en la nube, las url's linkeadas ya no son accesibles. 
+
 Cada caso indica la pantalla del enunciado, los pasos y el resultado esperado.
 ### Persona No Autenticada
 
